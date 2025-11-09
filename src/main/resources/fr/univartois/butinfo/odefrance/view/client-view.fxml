@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="640.0" prefWidth="833.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.univartois.butinfo.odefrance.controller.ControllerClient">
+   <center>
+      <VBox prefHeight="640.0" prefWidth="495.0" BorderPane.alignment="CENTER">
+         <children>
+            <Pane prefHeight="648.0" prefWidth="526.0">
+               <children>
+                  <TextField fx:id="nomField" alignment="CENTER" layoutX="119.0" layoutY="78.0" prefHeight="43.0" prefWidth="288.0" text="Nom" />
+                  <TextField fx:id="telephoneField" alignment="CENTER" layoutX="119.0" layoutY="358.0" prefHeight="43.0" prefWidth="288.0" text="Numero de Téléphone" />
+                  <TextField fx:id="prenomField" alignment="CENTER" layoutX="119.0" layoutY="143.0" prefHeight="43.0" prefWidth="288.0" text="Prenom" />
+                  <TextField fx:id="codeField" alignment="CENTER" layoutX="119.0" layoutY="211.0" prefHeight="43.0" prefWidth="288.0" text="Code" />
+                  <TextField fx:id="adresseField" alignment="CENTER" layoutX="119.0" layoutY="292.0" prefHeight="43.0" prefWidth="288.0" text="Adresse" />
+                  <TextField fx:id="mailField" alignment="CENTER" layoutX="119.0" layoutY="426.0" prefHeight="43.0" prefWidth="288.0" text="Email" />
+                  <TextField fx:id="fideliteField" alignment="CENTER" layoutX="119.0" layoutY="492.0" prefHeight="43.0" prefWidth="288.0" text="Points de fidélité" />
+                  <TextField fx:id="dateInscriptionField" alignment="CENTER" layoutX="119.0" layoutY="558.0" prefHeight="43.0" prefWidth="288.0" text="Date inscription" />
+                  <Label fx:id="detailsClient" alignment="CENTER" layoutX="121.0" layoutY="14.0" prefHeight="34.0" prefWidth="287.0" style="-fx-background-color: lightblue; -fx-border-color: lightgreen; -fx-border-width: 3px;" text="Details du client : " />
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+   </center>
+   <left>
+      <ListView fx:id="listViewClient" prefHeight="640.0" prefWidth="307.0" BorderPane.alignment="CENTER" />
+   </left>
+   <bottom>
+      <ButtonBar prefHeight="40.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <buttons>
+            <Button fx:id="ajoutBoutton" mnemonicParsing="false" text="Ajouter" />
+            <Button fx:id="editBoutton" mnemonicParsing="false" text="Modifier" />
+            <Button fx:id="deleteBoutton" mnemonicParsing="false" text="Supprimer" />
+         </buttons>
+      </ButtonBar>
+   </bottom>
+</BorderPane>
